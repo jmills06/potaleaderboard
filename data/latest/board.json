@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-30T06:00:22.627743-05:00",
+ "generated": "2026-12-01T06:00:24.307422-05:00",
  "season": 2026,
- "days_remaining": 31,
+ "days_remaining": 30,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -57,7 +57,7 @@
   "2026-11-12",
   "2026-11-19",
   "2026-11-26",
-  "2026-11-30"
+  "2026-12-01"
  ],
  "operators": [
   {
@@ -65,14 +65,14 @@
    "name": "Jason Maguran",
    "qth": "White Lake, MI",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "score": 3117,
+   "score": 3118,
    "activations": 231,
    "parks": 72,
    "qsos": 10708,
-   "hunter_qsos": 2804,
-   "hunter_parks": 459,
+   "hunter_qsos": 2805,
+   "hunter_parks": 460,
    "qsos_per_activation": 46.4,
-   "score_30d": 253,
+   "score_30d": 240,
    "activity": "fire",
    "streak_weeks": 8,
    "spark": [
@@ -124,7 +124,7 @@
     3057,
     3085,
     3117,
-    3117
+    3118
    ],
    "rank": 1,
    "gap_to_next": 0,
@@ -136,16 +136,16 @@
    "name": "Robert Jackson",
    "qth": "Providence, RI, USA",
    "gravatar": "ba9860a14193e5bff4c93cdde3608492",
-   "score": 2099,
+   "score": 2100,
    "activations": 160,
    "parks": 93,
    "qsos": 4020,
-   "hunter_qsos": 974,
+   "hunter_qsos": 976,
    "hunter_parks": 559,
    "qsos_per_activation": 25.1,
-   "score_30d": 151,
+   "score_30d": 152,
    "activity": "fire",
-   "streak_weeks": 2,
+   "streak_weeks": 3,
    "spark": [
     0,
     0,
@@ -195,7 +195,7 @@
     1949,
     2043,
     2099,
-    2099
+    2100
    ],
    "rank": 2,
    "gap_to_next": 1018,
@@ -214,8 +214,8 @@
    "hunter_qsos": 1362,
    "hunter_parks": 514,
    "qsos_per_activation": 28.9,
-   "score_30d": 223,
-   "activity": "fire",
+   "score_30d": 222,
+   "activity": "week",
    "streak_weeks": 7,
    "spark": [
     0,
@@ -269,7 +269,7 @@
     1853
    ],
    "rank": 3,
-   "gap_to_next": 246,
+   "gap_to_next": 247,
    "prev_rank_30d": 3,
    "movement": 0
   },
@@ -569,7 +569,7 @@
    "hunter_qsos": 367,
    "hunter_parks": 198,
    "qsos_per_activation": 24.7,
-   "score_30d": 248,
+   "score_30d": 238,
    "activity": "fire",
    "streak_weeks": 3,
    "spark": [
@@ -708,10 +708,10 @@
    "activations": 38,
    "parks": 9,
    "qsos": 2850,
-   "hunter_qsos": 2622,
-   "hunter_parks": 1047,
+   "hunter_qsos": 2625,
+   "hunter_parks": 1049,
    "qsos_per_activation": 75.0,
-   "score_30d": 150,
+   "score_30d": 149,
    "activity": "twoweek",
    "streak_weeks": 2,
    "spark": [
@@ -779,8 +779,8 @@
    "activations": 35,
    "parks": 22,
    "qsos": 939,
-   "hunter_qsos": 391,
-   "hunter_parks": 166,
+   "hunter_qsos": 392,
+   "hunter_parks": 167,
    "qsos_per_activation": 26.8,
    "score_30d": 0,
    "activity": "sixty",
@@ -921,8 +921,8 @@
    "activations": 21,
    "parks": 9,
    "qsos": 434,
-   "hunter_qsos": 524,
-   "hunter_parks": 379,
+   "hunter_qsos": 525,
+   "hunter_parks": 380,
    "qsos_per_activation": 20.7,
    "score_30d": 11,
    "activity": "month",
@@ -1569,13 +1569,13 @@
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2804
+   "value": 2805
   },
   "hot_hand": {
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 253
+   "value": 240
   },
   "longest_streak": {
    "callsign": "KN4AL",
@@ -1588,9 +1588,9 @@
   "activations": 1130,
   "parks": 497,
   "qsos": 38455,
-  "hunter_qsos": 17855,
-  "pace_activations": 1235,
-  "pace_qsos": 42024
+  "hunter_qsos": 17863,
+  "pace_activations": 1231,
+  "pace_qsos": 41899
  },
  "past_seasons": [
   {

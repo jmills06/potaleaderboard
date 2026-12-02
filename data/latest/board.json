@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01T06:00:24.307422-05:00",
+ "generated": "2026-12-02T06:00:26.238091-05:00",
  "season": 2026,
- "days_remaining": 30,
+ "days_remaining": 29,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -57,7 +57,7 @@
   "2026-11-12",
   "2026-11-19",
   "2026-11-26",
-  "2026-12-01"
+  "2026-12-02"
  ],
  "operators": [
   {
@@ -72,9 +72,9 @@
    "hunter_qsos": 2805,
    "hunter_parks": 460,
    "qsos_per_activation": 46.4,
-   "score_30d": 240,
-   "activity": "fire",
-   "streak_weeks": 8,
+   "score_30d": 228,
+   "activity": "twoweek",
+   "streak_weeks": 6,
    "spark": [
     0,
     310,
@@ -140,8 +140,8 @@
    "activations": 160,
    "parks": 93,
    "qsos": 4020,
-   "hunter_qsos": 976,
-   "hunter_parks": 559,
+   "hunter_qsos": 985,
+   "hunter_parks": 561,
    "qsos_per_activation": 25.1,
    "score_30d": 152,
    "activity": "fire",
@@ -207,16 +207,16 @@
    "name": "Terry Bone",
    "qth": "Canton Michigan",
    "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "score": 1853,
-   "activations": 143,
+   "score": 1865,
+   "activations": 144,
    "parks": 63,
-   "qsos": 4137,
-   "hunter_qsos": 1362,
-   "hunter_parks": 514,
+   "qsos": 4168,
+   "hunter_qsos": 1364,
+   "hunter_parks": 515,
    "qsos_per_activation": 28.9,
-   "score_30d": 222,
-   "activity": "week",
-   "streak_weeks": 7,
+   "score_30d": 221,
+   "activity": "fire",
+   "streak_weeks": 9,
    "spark": [
     0,
     54,
@@ -266,10 +266,10 @@
     1706,
     1811,
     1840,
-    1853
+    1865
    ],
    "rank": 3,
-   "gap_to_next": 247,
+   "gap_to_next": 235,
    "prev_rank_30d": 3,
    "movement": 0
   },
@@ -282,8 +282,8 @@
    "activations": 119,
    "parks": 50,
    "qsos": 4008,
-   "hunter_qsos": 1100,
-   "hunter_parks": 415,
+   "hunter_qsos": 1103,
+   "hunter_parks": 417,
    "qsos_per_activation": 33.7,
    "score_30d": 57,
    "activity": "twoweek",
@@ -340,7 +340,7 @@
     1562
    ],
    "rank": 4,
-   "gap_to_next": 291,
+   "gap_to_next": 303,
    "prev_rank_30d": 4,
    "movement": 0
   },
@@ -357,7 +357,7 @@
    "hunter_parks": 192,
    "qsos_per_activation": 28.1,
    "score_30d": 13,
-   "activity": "week",
+   "activity": "twoweek",
    "streak_weeks": 1,
    "spark": [
     0,
@@ -708,12 +708,12 @@
    "activations": 38,
    "parks": 9,
    "qsos": 2850,
-   "hunter_qsos": 2625,
-   "hunter_parks": 1049,
+   "hunter_qsos": 2628,
+   "hunter_parks": 1051,
    "qsos_per_activation": 75.0,
    "score_30d": 149,
    "activity": "twoweek",
-   "streak_weeks": 2,
+   "streak_weeks": 3,
    "spark": [
     0,
     2,
@@ -1572,25 +1572,25 @@
    "value": 2805
   },
   "hot_hand": {
-   "callsign": "KN4AL",
-   "name": "Jason Maguran",
-   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 240
+   "callsign": "W8JLN",
+   "name": "Joe Nunham",
+   "gravatar": "190139bbef45741f5b437975572d894e",
+   "value": 238
   },
   "longest_streak": {
-   "callsign": "KN4AL",
-   "name": "Jason Maguran",
-   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 8
+   "callsign": "W8TMB",
+   "name": "Terry Bone",
+   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
+   "value": 9
   }
  },
  "group": {
-  "activations": 1130,
+  "activations": 1131,
   "parks": 497,
-  "qsos": 38455,
-  "hunter_qsos": 17863,
-  "pace_activations": 1231,
-  "pace_qsos": 41899
+  "qsos": 38486,
+  "hunter_qsos": 17880,
+  "pace_activations": 1229,
+  "pace_qsos": 41808
  },
  "past_seasons": [
   {

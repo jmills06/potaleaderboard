@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T06:00:23.466105-05:00",
+ "generated": "2026-12-05T06:00:20.044198-05:00",
  "season": 2026,
- "days_remaining": 27,
+ "days_remaining": 26,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -58,7 +58,7 @@
   "2026-11-19",
   "2026-11-26",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-05"
  ],
  "operators": [
   {
@@ -217,7 +217,7 @@
    "hunter_qsos": 1370,
    "hunter_parks": 517,
    "qsos_per_activation": 28.9,
-   "score_30d": 209,
+   "score_30d": 199,
    "activity": "fire",
    "streak_weeks": 20,
    "spark": [
@@ -286,12 +286,12 @@
    "activations": 119,
    "parks": 50,
    "qsos": 4008,
-   "hunter_qsos": 1111,
-   "hunter_parks": 421,
+   "hunter_qsos": 1115,
+   "hunter_parks": 422,
    "qsos_per_activation": 33.7,
    "score_30d": 58,
-   "activity": "twoweek",
-   "streak_weeks": 2,
+   "activity": "month",
+   "streak_weeks": 0,
    "spark": [
     0,
     117,
@@ -434,7 +434,7 @@
    "hunter_parks": 473,
    "qsos_per_activation": 27.8,
    "score_30d": 11,
-   "activity": "week",
+   "activity": "twoweek",
    "streak_weeks": 1,
    "spark": [
     0,
@@ -646,8 +646,8 @@
    "activations": 55,
    "parks": 33,
    "qsos": 1587,
-   "hunter_qsos": 615,
-   "hunter_parks": 181,
+   "hunter_qsos": 622,
+   "hunter_parks": 182,
    "qsos_per_activation": 28.9,
    "score_30d": 0,
    "activity": "sixty",
@@ -718,10 +718,10 @@
    "activations": 38,
    "parks": 9,
    "qsos": 2850,
-   "hunter_qsos": 2633,
-   "hunter_parks": 1053,
+   "hunter_qsos": 2637,
+   "hunter_parks": 1056,
    "qsos_per_activation": 75.0,
-   "score_30d": 149,
+   "score_30d": 148,
    "activity": "month",
    "streak_weeks": 0,
    "spark": [
@@ -1610,9 +1610,9 @@
   "activations": 1132,
   "parks": 497,
   "qsos": 38503,
-  "hunter_qsos": 17902,
-  "pace_activations": 1222,
-  "pace_qsos": 41579
+  "hunter_qsos": 17917,
+  "pace_activations": 1219,
+  "pace_qsos": 41456
  },
  "past_seasons": [
   {

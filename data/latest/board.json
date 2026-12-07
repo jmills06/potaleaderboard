@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06T06:00:19.214721-05:00",
+ "generated": "2026-12-07T06:00:29.875530-05:00",
  "season": 2026,
- "days_remaining": 25,
+ "days_remaining": 24,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -58,7 +58,7 @@
   "2026-11-19",
   "2026-11-26",
   "2026-12-03",
-  "2026-12-06"
+  "2026-12-07"
  ],
  "operators": [
   {
@@ -70,12 +70,12 @@
    "activations": 239,
    "parks": 72,
    "qsos": 11187,
-   "hunter_qsos": 2863,
-   "hunter_parks": 479,
+   "hunter_qsos": 2874,
+   "hunter_parks": 482,
    "qsos_per_activation": 46.8,
    "score_30d": 310,
    "activity": "fire",
-   "streak_weeks": 5,
+   "streak_weeks": 9,
    "spark": [
     0,
     310,
@@ -214,12 +214,12 @@
    "activations": 144,
    "parks": 63,
    "qsos": 4168,
-   "hunter_qsos": 1371,
-   "hunter_parks": 517,
+   "hunter_qsos": 1373,
+   "hunter_parks": 518,
    "qsos_per_activation": 28.9,
    "score_30d": 188,
    "activity": "week",
-   "streak_weeks": 25,
+   "streak_weeks": 8,
    "spark": [
     0,
     54,
@@ -286,7 +286,7 @@
    "activations": 119,
    "parks": 50,
    "qsos": 4008,
-   "hunter_qsos": 1116,
+   "hunter_qsos": 1117,
    "hunter_parks": 422,
    "qsos_per_activation": 33.7,
    "score_30d": 58,
@@ -430,8 +430,8 @@
    "activations": 72,
    "parks": 18,
    "qsos": 2017,
-   "hunter_qsos": 2334,
-   "hunter_parks": 473,
+   "hunter_qsos": 2335,
+   "hunter_parks": 474,
    "qsos_per_activation": 28.0,
    "score_30d": 24,
    "activity": "week",
@@ -502,7 +502,7 @@
    "activations": 67,
    "parks": 32,
    "qsos": 2156,
-   "hunter_qsos": 1298,
+   "hunter_qsos": 1299,
    "hunter_parks": 536,
    "qsos_per_activation": 32.2,
    "score_30d": 14,
@@ -718,7 +718,7 @@
    "activations": 38,
    "parks": 9,
    "qsos": 2850,
-   "hunter_qsos": 2651,
+   "hunter_qsos": 2652,
    "hunter_parks": 1067,
    "qsos_per_activation": 75.0,
    "score_30d": 149,
@@ -1591,7 +1591,7 @@
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2863
+   "value": 2874
   },
   "hot_hand": {
    "callsign": "KN4AL",
@@ -1600,19 +1600,19 @@
    "value": 310
   },
   "longest_streak": {
-   "callsign": "W8TMB",
-   "name": "Terry Bone",
-   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 25
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 9
   }
  },
  "group": {
   "activations": 1140,
   "parks": 497,
   "qsos": 39005,
-  "hunter_qsos": 18008,
-  "pace_activations": 1224,
-  "pace_qsos": 41873
+  "hunter_qsos": 18025,
+  "pace_activations": 1220,
+  "pace_qsos": 41750
  },
  "past_seasons": [
   {

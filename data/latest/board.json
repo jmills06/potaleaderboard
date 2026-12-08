@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T06:00:29.875530-05:00",
+ "generated": "2026-12-08T06:00:21.445128-05:00",
  "season": 2026,
- "days_remaining": 24,
+ "days_remaining": 23,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -58,7 +58,7 @@
   "2026-11-19",
   "2026-11-26",
   "2026-12-03",
-  "2026-12-07"
+  "2026-12-08"
  ],
  "operators": [
   {
@@ -70,10 +70,10 @@
    "activations": 239,
    "parks": 72,
    "qsos": 11187,
-   "hunter_qsos": 2874,
-   "hunter_parks": 482,
+   "hunter_qsos": 2877,
+   "hunter_parks": 483,
    "qsos_per_activation": 46.8,
-   "score_30d": 310,
+   "score_30d": 294,
    "activity": "fire",
    "streak_weeks": 9,
    "spark": [
@@ -147,7 +147,7 @@
    "qsos_per_activation": 25.1,
    "score_30d": 152,
    "activity": "twoweek",
-   "streak_weeks": 2,
+   "streak_weeks": 3,
    "spark": [
     0,
     0,
@@ -214,8 +214,8 @@
    "activations": 144,
    "parks": 63,
    "qsos": 4168,
-   "hunter_qsos": 1373,
-   "hunter_parks": 518,
+   "hunter_qsos": 1376,
+   "hunter_parks": 519,
    "qsos_per_activation": 28.9,
    "score_30d": 188,
    "activity": "week",
@@ -286,8 +286,8 @@
    "activations": 119,
    "parks": 50,
    "qsos": 4008,
-   "hunter_qsos": 1117,
-   "hunter_parks": 422,
+   "hunter_qsos": 1120,
+   "hunter_parks": 424,
    "qsos_per_activation": 33.7,
    "score_30d": 58,
    "activity": "month",
@@ -430,8 +430,8 @@
    "activations": 72,
    "parks": 18,
    "qsos": 2017,
-   "hunter_qsos": 2335,
-   "hunter_parks": 474,
+   "hunter_qsos": 2336,
+   "hunter_parks": 475,
    "qsos_per_activation": 28.0,
    "score_30d": 24,
    "activity": "week",
@@ -502,8 +502,8 @@
    "activations": 67,
    "parks": 32,
    "qsos": 2156,
-   "hunter_qsos": 1299,
-   "hunter_parks": 536,
+   "hunter_qsos": 1300,
+   "hunter_parks": 537,
    "qsos_per_activation": 32.2,
    "score_30d": 14,
    "activity": "month",
@@ -718,8 +718,8 @@
    "activations": 38,
    "parks": 9,
    "qsos": 2850,
-   "hunter_qsos": 2652,
-   "hunter_parks": 1067,
+   "hunter_qsos": 2658,
+   "hunter_parks": 1069,
    "qsos_per_activation": 75.0,
    "score_30d": 149,
    "activity": "month",
@@ -1591,13 +1591,13 @@
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2874
+   "value": 2877
   },
   "hot_hand": {
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 310
+   "value": 294
   },
   "longest_streak": {
    "callsign": "KN4AL",
@@ -1610,9 +1610,9 @@
   "activations": 1140,
   "parks": 497,
   "qsos": 39005,
-  "hunter_qsos": 18025,
-  "pace_activations": 1220,
-  "pace_qsos": 41750
+  "hunter_qsos": 18042,
+  "pace_activations": 1217,
+  "pace_qsos": 41628
  },
  "past_seasons": [
   {

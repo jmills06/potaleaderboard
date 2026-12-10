@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T06:00:21.062340-05:00",
+ "generated": "2026-12-10T06:00:22.767782-05:00",
  "season": 2026,
- "days_remaining": 22,
+ "days_remaining": 21,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -58,7 +58,7 @@
   "2026-11-19",
   "2026-11-26",
   "2026-12-03",
-  "2026-12-09"
+  "2026-12-10"
  ],
  "operators": [
   {
@@ -70,12 +70,12 @@
    "activations": 239,
    "parks": 72,
    "qsos": 11187,
-   "hunter_qsos": 2880,
+   "hunter_qsos": 2892,
    "hunter_parks": 483,
    "qsos_per_activation": 46.8,
    "score_30d": 212,
    "activity": "fire",
-   "streak_weeks": 1,
+   "streak_weeks": 10,
    "spark": [
     0,
     310,
@@ -146,8 +146,8 @@
    "hunter_parks": 562,
    "qsos_per_activation": 25.1,
    "score_30d": 152,
-   "activity": "twoweek",
-   "streak_weeks": 3,
+   "activity": "month",
+   "streak_weeks": 0,
    "spark": [
     0,
     0,
@@ -219,7 +219,7 @@
    "qsos_per_activation": 28.5,
    "score_30d": 257,
    "activity": "fire",
-   "streak_weeks": 10,
+   "streak_weeks": 22,
    "spark": [
     0,
     54,
@@ -282,16 +282,16 @@
    "name": "Mark S. Torigian",
    "qth": "Fowlerville, Michigan",
    "gravatar": "9b5cd665e3a4043cf2245ebf25410247",
-   "score": 1563,
-   "activations": 119,
+   "score": 1596,
+   "activations": 122,
    "parks": 50,
-   "qsos": 4008,
-   "hunter_qsos": 1123,
-   "hunter_parks": 425,
-   "qsos_per_activation": 33.7,
-   "score_30d": 58,
-   "activity": "month",
-   "streak_weeks": 0,
+   "qsos": 4073,
+   "hunter_qsos": 1140,
+   "hunter_parks": 431,
+   "qsos_per_activation": 33.4,
+   "score_30d": 91,
+   "activity": "fire",
+   "streak_weeks": 1,
    "spark": [
     0,
     117,
@@ -342,10 +342,10 @@
     1540,
     1562,
     1563,
-    1563
+    1596
    ],
    "rank": 4,
-   "gap_to_next": 371,
+   "gap_to_next": 338,
    "prev_rank_30d": 4,
    "movement": 0
   },
@@ -417,7 +417,7 @@
     948
    ],
    "rank": 5,
-   "gap_to_next": 615,
+   "gap_to_next": 648,
    "prev_rank_30d": 5,
    "movement": 0
   },
@@ -570,16 +570,16 @@
    "name": "Joe Nunham",
    "qth": "Chelsea, MI",
    "gravatar": "190139bbef45741f5b437975572d894e",
-   "score": 790,
-   "activations": 63,
+   "score": 801,
+   "activations": 64,
    "parks": 25,
-   "qsos": 1558,
-   "hunter_qsos": 370,
-   "hunter_parks": 199,
-   "qsos_per_activation": 24.7,
-   "score_30d": 238,
-   "activity": "twoweek",
-   "streak_weeks": 3,
+   "qsos": 1569,
+   "hunter_qsos": 379,
+   "hunter_parks": 205,
+   "qsos_per_activation": 24.5,
+   "score_30d": 249,
+   "activity": "week",
+   "streak_weeks": 1,
    "spark": [
     0,
     12,
@@ -630,10 +630,10 @@
     605,
     790,
     790,
-    790
+    801
    ],
    "rank": 8,
-   "gap_to_next": 110,
+   "gap_to_next": 99,
    "prev_rank_30d": 9,
    "movement": 1
   },
@@ -705,7 +705,7 @@
     741
    ],
    "rank": 9,
-   "gap_to_next": 49,
+   "gap_to_next": 60,
    "prev_rank_30d": 8,
    "movement": -1
   },
@@ -714,15 +714,15 @@
    "name": "Greg Bodker",
    "qth": "Houghton Lake,  Michigan EN-74",
    "gravatar": "d8bc406f844a64e222b477a58ae02da4",
-   "score": 617,
-   "activations": 39,
+   "score": 630,
+   "activations": 40,
    "parks": 10,
-   "qsos": 2874,
-   "hunter_qsos": 2668,
-   "hunter_parks": 1072,
-   "qsos_per_activation": 73.7,
-   "score_30d": 162,
-   "activity": "week",
+   "qsos": 2917,
+   "hunter_qsos": 2689,
+   "hunter_parks": 1076,
+   "qsos_per_activation": 72.9,
+   "score_30d": 175,
+   "activity": "fire",
    "streak_weeks": 1,
    "spark": [
     0,
@@ -774,10 +774,10 @@
     537,
     602,
     602,
-    617
+    630
    ],
    "rank": 10,
-   "gap_to_next": 124,
+   "gap_to_next": 111,
    "prev_rank_30d": 11,
    "movement": 1
   },
@@ -849,7 +849,7 @@
     471
    ],
    "rank": 11,
-   "gap_to_next": 146,
+   "gap_to_next": 159,
    "prev_rank_30d": 10,
    "movement": -1
   },
@@ -930,16 +930,16 @@
    "name": "Edward Ernest",
    "qth": "Manchester, MI",
    "gravatar": "1179def46e76d85186be46cbd37b621a",
-   "score": 269,
-   "activations": 21,
-   "parks": 9,
-   "qsos": 434,
-   "hunter_qsos": 527,
-   "hunter_parks": 380,
-   "qsos_per_activation": 20.7,
-   "score_30d": 0,
-   "activity": "sixty",
-   "streak_weeks": 0,
+   "score": 283,
+   "activations": 22,
+   "parks": 10,
+   "qsos": 445,
+   "hunter_qsos": 536,
+   "hunter_parks": 386,
+   "qsos_per_activation": 20.2,
+   "score_30d": 14,
+   "activity": "week",
+   "streak_weeks": 1,
    "spark": [
     0,
     0,
@@ -990,10 +990,10 @@
     269,
     269,
     269,
-    269
+    283
    ],
    "rank": 13,
-   "gap_to_next": 61,
+   "gap_to_next": 47,
    "prev_rank_30d": 13,
    "movement": 0
   },
@@ -1065,7 +1065,7 @@
     160
    ],
    "rank": 14,
-   "gap_to_next": 109,
+   "gap_to_next": 123,
    "prev_rank_30d": 14,
    "movement": 0
   },
@@ -1585,13 +1585,13 @@
    "callsign": "WB8IZM",
    "name": "Greg Bodker",
    "gravatar": "d8bc406f844a64e222b477a58ae02da4",
-   "value": 73.7
+   "value": 72.9
   },
   "top_hunter": {
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2880
+   "value": 2892
   },
   "hot_hand": {
    "callsign": "W8TMB",
@@ -1603,16 +1603,16 @@
    "callsign": "W8TMB",
    "name": "Terry Bone",
    "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 10
+   "value": 22
   }
  },
  "group": {
-  "activations": 1146,
-  "parks": 503,
-  "qsos": 39105,
-  "hunter_qsos": 18063,
-  "pace_activations": 1220,
-  "pace_qsos": 41613
+  "activations": 1152,
+  "parks": 504,
+  "qsos": 39235,
+  "hunter_qsos": 18131,
+  "pace_activations": 1222,
+  "pace_qsos": 41630
  },
  "past_seasons": [
   {

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T06:00:20.995316-05:00",
+ "generated": "2026-12-14T06:00:23.854666-05:00",
  "season": 2026,
- "days_remaining": 18,
+ "days_remaining": 17,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -59,7 +59,7 @@
   "2026-11-26",
   "2026-12-03",
   "2026-12-10",
-  "2026-12-13"
+  "2026-12-14"
  ],
  "operators": [
   {
@@ -71,12 +71,12 @@
    "activations": 244,
    "parks": 72,
    "qsos": 11337,
-   "hunter_qsos": 2904,
-   "hunter_parks": 488,
+   "hunter_qsos": 2908,
+   "hunter_parks": 489,
    "qsos_per_activation": 46.5,
    "score_30d": 224,
    "activity": "fire",
-   "streak_weeks": 6,
+   "streak_weeks": 10,
    "spark": [
     0,
     310,
@@ -144,8 +144,8 @@
    "activations": 160,
    "parks": 93,
    "qsos": 4020,
-   "hunter_qsos": 988,
-   "hunter_parks": 562,
+   "hunter_qsos": 997,
+   "hunter_parks": 569,
    "qsos_per_activation": 25.1,
    "score_30d": 151,
    "activity": "month",
@@ -222,7 +222,7 @@
    "qsos_per_activation": 29.3,
    "score_30d": 232,
    "activity": "fire",
-   "streak_weeks": 26,
+   "streak_weeks": 9,
    "spark": [
     0,
     54,
@@ -290,7 +290,7 @@
    "activations": 122,
    "parks": 50,
    "qsos": 4073,
-   "hunter_qsos": 1148,
+   "hunter_qsos": 1153,
    "hunter_parks": 434,
    "qsos_per_activation": 33.4,
    "score_30d": 91,
@@ -432,16 +432,16 @@
    "name": "Mike Case",
    "qth": "South Lyon, MI",
    "gravatar": "800c9b24121fa602a348f43ca260105f",
-   "score": 922,
-   "activations": 72,
+   "score": 934,
+   "activations": 73,
    "parks": 18,
-   "qsos": 2017,
-   "hunter_qsos": 2336,
-   "hunter_parks": 475,
-   "qsos_per_activation": 28.0,
-   "score_30d": 24,
-   "activity": "twoweek",
-   "streak_weeks": 2,
+   "qsos": 2070,
+   "hunter_qsos": 2343,
+   "hunter_parks": 478,
+   "qsos_per_activation": 28.4,
+   "score_30d": 36,
+   "activity": "week",
+   "streak_weeks": 3,
    "spark": [
     0,
     19,
@@ -493,10 +493,10 @@
     898,
     909,
     922,
-    922
+    934
    ],
    "rank": 6,
-   "gap_to_next": 26,
+   "gap_to_next": 14,
    "prev_rank_30d": 6,
    "movement": 0
   },
@@ -509,8 +509,8 @@
    "activations": 67,
    "parks": 32,
    "qsos": 2156,
-   "hunter_qsos": 1302,
-   "hunter_parks": 539,
+   "hunter_qsos": 1305,
+   "hunter_parks": 541,
    "qsos_per_activation": 32.2,
    "score_30d": 14,
    "activity": "month",
@@ -569,7 +569,7 @@
     900
    ],
    "rank": 7,
-   "gap_to_next": 22,
+   "gap_to_next": 34,
    "prev_rank_30d": 7,
    "movement": 0
   },
@@ -582,8 +582,8 @@
    "activations": 64,
    "parks": 25,
    "qsos": 1569,
-   "hunter_qsos": 381,
-   "hunter_parks": 207,
+   "hunter_qsos": 382,
+   "hunter_parks": 208,
    "qsos_per_activation": 24.5,
    "score_30d": 222,
    "activity": "week",
@@ -728,8 +728,8 @@
    "activations": 40,
    "parks": 10,
    "qsos": 2917,
-   "hunter_qsos": 2709,
-   "hunter_parks": 1087,
+   "hunter_qsos": 2716,
+   "hunter_parks": 1091,
    "qsos_per_activation": 72.9,
    "score_30d": 95,
    "activity": "fire",
@@ -947,8 +947,8 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 538,
-   "hunter_parks": 388,
+   "hunter_qsos": 540,
+   "hunter_parks": 389,
    "qsos_per_activation": 20.2,
    "score_30d": 14,
    "activity": "week",
@@ -1312,8 +1312,8 @@
    "activations": 2,
    "parks": 1,
    "qsos": 36,
-   "hunter_qsos": 21,
-   "hunter_parks": 15,
+   "hunter_qsos": 22,
+   "hunter_parks": 16,
    "qsos_per_activation": 18.0,
    "score_30d": 0,
    "activity": "inactive",
@@ -1613,7 +1613,7 @@
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2904
+   "value": 2908
   },
   "hot_hand": {
    "callsign": "W8TMB",
@@ -1622,19 +1622,19 @@
    "value": 232
   },
   "longest_streak": {
-   "callsign": "W8TMB",
-   "name": "Terry Bone",
-   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 26
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 10
   }
  },
  "group": {
-  "activations": 1158,
+  "activations": 1159,
   "parks": 504,
-  "qsos": 39537,
-  "hunter_qsos": 18196,
-  "pace_activations": 1218,
-  "pace_qsos": 41588
+  "qsos": 39590,
+  "hunter_qsos": 18235,
+  "pace_activations": 1216,
+  "pace_qsos": 41524
  },
  "past_seasons": [
   {

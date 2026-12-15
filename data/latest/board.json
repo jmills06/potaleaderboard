@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T06:00:23.854666-05:00",
+ "generated": "2026-12-15T06:00:21.688229-05:00",
  "season": 2026,
- "days_remaining": 17,
+ "days_remaining": 16,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -59,7 +59,7 @@
   "2026-11-26",
   "2026-12-03",
   "2026-12-10",
-  "2026-12-14"
+  "2026-12-15"
  ],
  "operators": [
   {
@@ -74,7 +74,7 @@
    "hunter_qsos": 2908,
    "hunter_parks": 489,
    "qsos_per_activation": 46.5,
-   "score_30d": 224,
+   "score_30d": 211,
    "activity": "fire",
    "streak_weeks": 10,
    "spark": [
@@ -140,16 +140,16 @@
    "name": "Robert Jackson",
    "qth": "Providence, RI, USA",
    "gravatar": "ba9860a14193e5bff4c93cdde3608492",
-   "score": 2100,
-   "activations": 160,
-   "parks": 93,
-   "qsos": 4020,
-   "hunter_qsos": 997,
-   "hunter_parks": 569,
-   "qsos_per_activation": 25.1,
-   "score_30d": 151,
-   "activity": "month",
-   "streak_weeks": 0,
+   "score": 2127,
+   "activations": 162,
+   "parks": 94,
+   "qsos": 4099,
+   "hunter_qsos": 1000,
+   "hunter_parks": 570,
+   "qsos_per_activation": 25.3,
+   "score_30d": 178,
+   "activity": "fire",
+   "streak_weeks": 1,
    "spark": [
     0,
     0,
@@ -201,10 +201,10 @@
     2099,
     2100,
     2100,
-    2100
+    2127
    ],
    "rank": 2,
-   "gap_to_next": 1181,
+   "gap_to_next": 1154,
    "prev_rank_30d": 2,
    "movement": 0
   },
@@ -220,7 +220,7 @@
    "hunter_qsos": 1393,
    "hunter_parks": 524,
    "qsos_per_activation": 29.3,
-   "score_30d": 232,
+   "score_30d": 218,
    "activity": "fire",
    "streak_weeks": 9,
    "spark": [
@@ -277,7 +277,7 @@
     1952
    ],
    "rank": 3,
-   "gap_to_next": 148,
+   "gap_to_next": 175,
    "prev_rank_30d": 3,
    "movement": 0
   },
@@ -290,7 +290,7 @@
    "activations": 122,
    "parks": 50,
    "qsos": 4073,
-   "hunter_qsos": 1153,
+   "hunter_qsos": 1154,
    "hunter_parks": 434,
    "qsos_per_activation": 33.4,
    "score_30d": 91,
@@ -436,8 +436,8 @@
    "activations": 73,
    "parks": 18,
    "qsos": 2070,
-   "hunter_qsos": 2343,
-   "hunter_parks": 478,
+   "hunter_qsos": 2344,
+   "hunter_parks": 479,
    "qsos_per_activation": 28.4,
    "score_30d": 36,
    "activity": "week",
@@ -582,10 +582,10 @@
    "activations": 64,
    "parks": 25,
    "qsos": 1569,
-   "hunter_qsos": 382,
-   "hunter_parks": 208,
+   "hunter_qsos": 383,
+   "hunter_parks": 209,
    "qsos_per_activation": 24.5,
-   "score_30d": 222,
+   "score_30d": 211,
    "activity": "week",
    "streak_weeks": 1,
    "spark": [
@@ -947,8 +947,8 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 540,
-   "hunter_parks": 389,
+   "hunter_qsos": 541,
+   "hunter_parks": 390,
    "qsos_per_activation": 20.2,
    "score_30d": 14,
    "activity": "week",
@@ -1601,7 +1601,7 @@
    "callsign": "N1RWJ",
    "name": "Robert Jackson",
    "gravatar": "ba9860a14193e5bff4c93cdde3608492",
-   "value": 93
+   "value": 94
   },
   "rate_machine": {
    "callsign": "WB8IZM",
@@ -1619,7 +1619,7 @@
    "callsign": "W8TMB",
    "name": "Terry Bone",
    "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 232
+   "value": 218
   },
   "longest_streak": {
    "callsign": "KN4AL",
@@ -1629,12 +1629,12 @@
   }
  },
  "group": {
-  "activations": 1159,
-  "parks": 504,
-  "qsos": 39590,
-  "hunter_qsos": 18235,
-  "pace_activations": 1216,
-  "pace_qsos": 41524
+  "activations": 1161,
+  "parks": 505,
+  "qsos": 39669,
+  "hunter_qsos": 18242,
+  "pace_activations": 1214,
+  "pace_qsos": 41488
  },
  "past_seasons": [
   {

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T06:00:20.252852-05:00",
+ "generated": "2026-12-18T06:00:22.091432-05:00",
  "season": 2026,
- "days_remaining": 14,
+ "days_remaining": 13,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -59,7 +59,8 @@
   "2026-11-26",
   "2026-12-03",
   "2026-12-10",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "operators": [
   {
@@ -75,7 +76,7 @@
    "hunter_parks": 489,
    "qsos_per_activation": 46.5,
    "score_30d": 196,
-   "activity": "fire",
+   "activity": "week",
    "streak_weeks": 11,
    "spark": [
     0,
@@ -128,6 +129,7 @@
     3117,
     3128,
     3223,
+    3281,
     3281
    ],
    "rank": 1,
@@ -201,6 +203,7 @@
     2099,
     2100,
     2100,
+    2127,
     2127
    ],
    "rank": 2,
@@ -217,12 +220,12 @@
    "activations": 151,
    "parks": 68,
    "qsos": 4501,
-   "hunter_qsos": 1398,
-   "hunter_parks": 525,
+   "hunter_qsos": 1401,
+   "hunter_parks": 526,
    "qsos_per_activation": 29.8,
-   "score_30d": 214,
-   "activity": "fire",
-   "streak_weeks": 23,
+   "score_30d": 173,
+   "activity": "week",
+   "streak_weeks": 22,
    "spark": [
     0,
     54,
@@ -274,6 +277,7 @@
     1840,
     1865,
     1934,
+    1967,
     1967
    ],
    "rank": 3,
@@ -286,16 +290,16 @@
    "name": "Mark S. Torigian",
    "qth": "Fowlerville, Michigan",
    "gravatar": "9b5cd665e3a4043cf2245ebf25410247",
-   "score": 1597,
-   "activations": 122,
+   "score": 1608,
+   "activations": 123,
    "parks": 50,
-   "qsos": 4073,
-   "hunter_qsos": 1154,
-   "hunter_parks": 434,
-   "qsos_per_activation": 33.4,
-   "score_30d": 57,
-   "activity": "twoweek",
-   "streak_weeks": 1,
+   "qsos": 4092,
+   "hunter_qsos": 1161,
+   "hunter_parks": 436,
+   "qsos_per_activation": 33.3,
+   "score_30d": 68,
+   "activity": "week",
+   "streak_weeks": 2,
    "spark": [
     0,
     117,
@@ -347,10 +351,11 @@
     1562,
     1563,
     1596,
-    1597
+    1597,
+    1608
    ],
    "rank": 4,
-   "gap_to_next": 370,
+   "gap_to_next": 359,
    "prev_rank_30d": 4,
    "movement": 0
   },
@@ -420,10 +425,11 @@
     948,
     948,
     948,
+    948,
     948
    ],
    "rank": 5,
-   "gap_to_next": 649,
+   "gap_to_next": 660,
    "prev_rank_30d": 5,
    "movement": 0
   },
@@ -436,8 +442,8 @@
    "activations": 73,
    "parks": 18,
    "qsos": 2070,
-   "hunter_qsos": 2344,
-   "hunter_parks": 479,
+   "hunter_qsos": 2349,
+   "hunter_parks": 483,
    "qsos_per_activation": 28.4,
    "score_30d": 36,
    "activity": "week",
@@ -493,6 +499,7 @@
     898,
     909,
     922,
+    934,
     934
    ],
    "rank": 6,
@@ -564,6 +571,7 @@
     886,
     887,
     899,
+    900,
     900,
     900,
     900
@@ -639,6 +647,7 @@
     790,
     790,
     801,
+    801,
     801
    ],
    "rank": 8,
@@ -712,6 +721,7 @@
     741,
     741,
     741,
+    741,
     741
    ],
    "rank": 9,
@@ -724,14 +734,14 @@
    "name": "Greg Bodker",
    "qth": "Houghton Lake,  Michigan EN-74",
    "gravatar": "d8bc406f844a64e222b477a58ae02da4",
-   "score": 645,
+   "score": 646,
    "activations": 41,
    "parks": 11,
    "qsos": 2957,
-   "hunter_qsos": 2731,
-   "hunter_parks": 1094,
+   "hunter_qsos": 2735,
+   "hunter_parks": 1097,
    "qsos_per_activation": 72.1,
-   "score_30d": 109,
+   "score_30d": 110,
    "activity": "week",
    "streak_weeks": 2,
    "spark": [
@@ -785,10 +795,11 @@
     602,
     602,
     630,
-    645
+    645,
+    646
    ],
    "rank": 10,
-   "gap_to_next": 96,
+   "gap_to_next": 95,
    "prev_rank_30d": 10,
    "movement": 0
   },
@@ -858,10 +869,11 @@
     471,
     471,
     471,
+    471,
     471
    ],
    "rank": 11,
-   "gap_to_next": 174,
+   "gap_to_next": 175,
    "prev_rank_30d": 11,
    "movement": 0
   },
@@ -874,7 +886,7 @@
    "activations": 23,
    "parks": 9,
    "qsos": 1326,
-   "hunter_qsos": 335,
+   "hunter_qsos": 336,
    "hunter_parks": 142,
    "qsos_per_activation": 57.7,
    "score_30d": 0,
@@ -931,6 +943,7 @@
     330,
     330,
     330,
+    330,
     330
    ],
    "rank": 12,
@@ -947,8 +960,8 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 552,
-   "hunter_parks": 397,
+   "hunter_qsos": 558,
+   "hunter_parks": 399,
    "qsos_per_activation": 20.2,
    "score_30d": 14,
    "activity": "twoweek",
@@ -1003,6 +1016,7 @@
     269,
     269,
     269,
+    283,
     283,
     283
    ],
@@ -1077,6 +1091,7 @@
     160,
     160,
     160,
+    160,
     160
    ],
    "rank": 14,
@@ -1089,14 +1104,14 @@
    "name": "Michael C. Van Huysse",
    "qth": "Hartland Township, MI, USA",
    "gravatar": "6427bb947d92848628bcda19069d090c",
-   "score": 157,
+   "score": 158,
    "activations": 12,
    "parks": 6,
    "qsos": 147,
-   "hunter_qsos": 607,
-   "hunter_parks": 325,
+   "hunter_qsos": 611,
+   "hunter_parks": 329,
    "qsos_per_activation": 12.2,
-   "score_30d": 0,
+   "score_30d": 1,
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
@@ -1150,10 +1165,11 @@
     157,
     157,
     157,
-    157
+    157,
+    158
    ],
    "rank": 15,
-   "gap_to_next": 3,
+   "gap_to_next": 2,
    "prev_rank_30d": 15,
    "movement": 0
   },
@@ -1223,10 +1239,11 @@
     73,
     73,
     73,
+    73,
     73
    ],
    "rank": 16,
-   "gap_to_next": 84,
+   "gap_to_next": 85,
    "prev_rank_30d": 16,
    "movement": 0
   },
@@ -1250,6 +1267,7 @@
     0,
     0,
     0,
+    31,
     31,
     31,
     31,
@@ -1369,6 +1387,7 @@
     25,
     25,
     25,
+    25,
     25
    ],
    "rank": 18,
@@ -1442,6 +1461,7 @@
     16,
     16,
     16,
+    16,
     16
    ],
    "rank": 19,
@@ -1489,6 +1509,7 @@
     0,
     0,
     14,
+    15,
     15,
     15,
     15,
@@ -1588,6 +1609,7 @@
     0,
     0,
     1,
+    1,
     1
    ],
    "rank": 21,
@@ -1616,25 +1638,25 @@
    "value": 2910
   },
   "hot_hand": {
-   "callsign": "W8TMB",
-   "name": "Terry Bone",
-   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 214
+   "callsign": "W8JLN",
+   "name": "Joe Nunham",
+   "gravatar": "190139bbef45741f5b437975572d894e",
+   "value": 211
   },
   "longest_streak": {
    "callsign": "W8TMB",
    "name": "Terry Bone",
    "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 23
+   "value": 22
   }
  },
  "group": {
-  "activations": 1163,
+  "activations": 1164,
   "parks": 506,
-  "qsos": 39814,
-  "hunter_qsos": 18283,
-  "pace_activations": 1209,
-  "pace_qsos": 41402
+  "qsos": 39833,
+  "hunter_qsos": 18313,
+  "pace_activations": 1207,
+  "pace_qsos": 41304
  },
  "past_seasons": [
   {

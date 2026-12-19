@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T06:00:22.091432-05:00",
+ "generated": "2026-12-19T06:00:22.884189-05:00",
  "season": 2026,
- "days_remaining": 13,
+ "days_remaining": 12,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -60,7 +60,7 @@
   "2026-12-03",
   "2026-12-10",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-19"
  ],
  "operators": [
   {
@@ -149,7 +149,7 @@
    "hunter_qsos": 1002,
    "hunter_parks": 571,
    "qsos_per_activation": 25.3,
-   "score_30d": 85,
+   "score_30d": 84,
    "activity": "fire",
    "streak_weeks": 1,
    "spark": [
@@ -223,7 +223,7 @@
    "hunter_qsos": 1401,
    "hunter_parks": 526,
    "qsos_per_activation": 29.8,
-   "score_30d": 173,
+   "score_30d": 156,
    "activity": "week",
    "streak_weeks": 22,
    "spark": [
@@ -438,16 +438,16 @@
    "name": "Mike Case",
    "qth": "South Lyon, MI",
    "gravatar": "800c9b24121fa602a348f43ca260105f",
-   "score": 934,
+   "score": 935,
    "activations": 73,
    "parks": 18,
    "qsos": 2070,
-   "hunter_qsos": 2349,
+   "hunter_qsos": 2351,
    "hunter_parks": 483,
    "qsos_per_activation": 28.4,
-   "score_30d": 36,
+   "score_30d": 37,
    "activity": "week",
-   "streak_weeks": 3,
+   "streak_weeks": 2,
    "spark": [
     0,
     19,
@@ -500,10 +500,10 @@
     909,
     922,
     934,
-    934
+    935
    ],
    "rank": 6,
-   "gap_to_next": 14,
+   "gap_to_next": 13,
    "prev_rank_30d": 6,
    "movement": 0
   },
@@ -577,7 +577,7 @@
     900
    ],
    "rank": 7,
-   "gap_to_next": 34,
+   "gap_to_next": 35,
    "prev_rank_30d": 7,
    "movement": 0
   },
@@ -593,7 +593,7 @@
    "hunter_qsos": 383,
    "hunter_parks": 209,
    "qsos_per_activation": 24.5,
-   "score_30d": 211,
+   "score_30d": 196,
    "activity": "twoweek",
    "streak_weeks": 1,
    "spark": [
@@ -738,10 +738,10 @@
    "activations": 41,
    "parks": 11,
    "qsos": 2957,
-   "hunter_qsos": 2735,
-   "hunter_parks": 1097,
+   "hunter_qsos": 2741,
+   "hunter_parks": 1101,
    "qsos_per_activation": 72.1,
-   "score_30d": 110,
+   "score_30d": 109,
    "activity": "week",
    "streak_weeks": 2,
    "spark": [
@@ -960,7 +960,7 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 558,
+   "hunter_qsos": 559,
    "hunter_parks": 399,
    "qsos_per_activation": 20.2,
    "score_30d": 14,
@@ -1108,7 +1108,7 @@
    "activations": 12,
    "parks": 6,
    "qsos": 147,
-   "hunter_qsos": 611,
+   "hunter_qsos": 612,
    "hunter_parks": 329,
    "qsos_per_activation": 12.2,
    "score_30d": 1,
@@ -1404,8 +1404,8 @@
    "activations": 1,
    "parks": 1,
    "qsos": 17,
-   "hunter_qsos": 108,
-   "hunter_parks": 89,
+   "hunter_qsos": 109,
+   "hunter_parks": 90,
    "qsos_per_activation": 17.0,
    "score_30d": 0,
    "activity": "inactive",
@@ -1638,10 +1638,10 @@
    "value": 2910
   },
   "hot_hand": {
-   "callsign": "W8JLN",
-   "name": "Joe Nunham",
-   "gravatar": "190139bbef45741f5b437975572d894e",
-   "value": 211
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 196
   },
   "longest_streak": {
    "callsign": "W8TMB",
@@ -1654,9 +1654,9 @@
   "activations": 1164,
   "parks": 506,
   "qsos": 39833,
-  "hunter_qsos": 18313,
-  "pace_activations": 1207,
-  "pace_qsos": 41304
+  "hunter_qsos": 18324,
+  "pace_activations": 1204,
+  "pace_qsos": 41187
  },
  "past_seasons": [
   {

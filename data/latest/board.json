@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T06:00:25.561963-05:00",
+ "generated": "2026-12-21T06:00:26.037843-05:00",
  "season": 2026,
- "days_remaining": 11,
+ "days_remaining": 10,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -60,7 +60,7 @@
   "2026-12-03",
   "2026-12-10",
   "2026-12-17",
-  "2026-12-20"
+  "2026-12-21"
  ],
  "operators": [
   {
@@ -77,7 +77,7 @@
    "qsos_per_activation": 46.7,
    "score_30d": 224,
    "activity": "fire",
-   "streak_weeks": 7,
+   "streak_weeks": 11,
    "spark": [
     0,
     310,
@@ -149,7 +149,7 @@
    "hunter_qsos": 1003,
    "hunter_parks": 571,
    "qsos_per_activation": 25.3,
-   "score_30d": 71,
+   "score_30d": 70,
    "activity": "fire",
    "streak_weeks": 1,
    "spark": [
@@ -223,9 +223,9 @@
    "hunter_qsos": 1403,
    "hunter_parks": 528,
    "qsos_per_activation": 30.2,
-   "score_30d": 167,
+   "score_30d": 152,
    "activity": "fire",
-   "streak_weeks": 27,
+   "streak_weeks": 10,
    "spark": [
     0,
     54,
@@ -294,10 +294,10 @@
    "activations": 123,
    "parks": 50,
    "qsos": 4092,
-   "hunter_qsos": 1165,
-   "hunter_parks": 439,
+   "hunter_qsos": 1170,
+   "hunter_parks": 440,
    "qsos_per_activation": 33.3,
-   "score_30d": 57,
+   "score_30d": 46,
    "activity": "week",
    "streak_weeks": 2,
    "spark": [
@@ -368,7 +368,7 @@
    "activations": 70,
    "parks": 45,
    "qsos": 1967,
-   "hunter_qsos": 755,
+   "hunter_qsos": 756,
    "hunter_parks": 192,
    "qsos_per_activation": 28.1,
    "score_30d": 13,
@@ -438,16 +438,16 @@
    "name": "Mike Case",
    "qth": "South Lyon, MI",
    "gravatar": "800c9b24121fa602a348f43ca260105f",
-   "score": 929,
-   "activations": 73,
+   "score": 940,
+   "activations": 74,
    "parks": 16,
-   "qsos": 2070,
-   "hunter_qsos": 2351,
+   "qsos": 2104,
+   "hunter_qsos": 2354,
    "hunter_parks": 483,
    "qsos_per_activation": 28.4,
-   "score_30d": 31,
+   "score_30d": 42,
    "activity": "week",
-   "streak_weeks": 1,
+   "streak_weeks": 4,
    "spark": [
     0,
     19,
@@ -500,10 +500,10 @@
     909,
     922,
     934,
-    929
+    940
    ],
    "rank": 6,
-   "gap_to_next": 19,
+   "gap_to_next": 8,
    "prev_rank_30d": 6,
    "movement": 0
   },
@@ -512,16 +512,16 @@
    "name": "Rory Locke",
    "qth": "South Lyon, MI",
    "gravatar": "bca9066d200a8f9cc25d6cb63cf09761",
-   "score": 897,
-   "activations": 67,
+   "score": 908,
+   "activations": 68,
    "parks": 31,
-   "qsos": 2156,
-   "hunter_qsos": 1310,
-   "hunter_parks": 542,
-   "qsos_per_activation": 32.2,
-   "score_30d": 10,
-   "activity": "month",
-   "streak_weeks": 0,
+   "qsos": 2173,
+   "hunter_qsos": 1325,
+   "hunter_parks": 547,
+   "qsos_per_activation": 32.0,
+   "score_30d": 21,
+   "activity": "week",
+   "streak_weeks": 1,
    "spark": [
     0,
     30,
@@ -574,7 +574,7 @@
     900,
     900,
     900,
-    897
+    908
    ],
    "rank": 7,
    "gap_to_next": 32,
@@ -593,7 +593,7 @@
    "hunter_qsos": 383,
    "hunter_parks": 209,
    "qsos_per_activation": 24.5,
-   "score_30d": 184,
+   "score_30d": 169,
    "activity": "twoweek",
    "streak_weeks": 1,
    "spark": [
@@ -651,7 +651,7 @@
     801
    ],
    "rank": 8,
-   "gap_to_next": 96,
+   "gap_to_next": 107,
    "prev_rank_30d": 9,
    "movement": 1
   },
@@ -664,8 +664,8 @@
    "activations": 57,
    "parks": 33,
    "qsos": 1759,
-   "hunter_qsos": 639,
-   "hunter_parks": 189,
+   "hunter_qsos": 643,
+   "hunter_parks": 190,
    "qsos_per_activation": 30.9,
    "score_30d": 29,
    "activity": "fire",
@@ -738,10 +738,10 @@
    "activations": 41,
    "parks": 11,
    "qsos": 2957,
-   "hunter_qsos": 2748,
-   "hunter_parks": 1107,
+   "hunter_qsos": 2754,
+   "hunter_parks": 1110,
    "qsos_per_activation": 72.1,
-   "score_30d": 46,
+   "score_30d": 45,
    "activity": "week",
    "streak_weeks": 2,
    "spark": [
@@ -960,8 +960,8 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 566,
-   "hunter_parks": 404,
+   "hunter_qsos": 568,
+   "hunter_parks": 406,
    "qsos_per_activation": 20.2,
    "score_30d": 15,
    "activity": "twoweek",
@@ -1108,7 +1108,7 @@
    "activations": 12,
    "parks": 6,
    "qsos": 147,
-   "hunter_qsos": 614,
+   "hunter_qsos": 615,
    "hunter_parks": 329,
    "qsos_per_activation": 12.2,
    "score_30d": 1,
@@ -1644,19 +1644,19 @@
    "value": 224
   },
   "longest_streak": {
-   "callsign": "W8TMB",
-   "name": "Terry Bone",
-   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "value": 27
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 11
   }
  },
  "group": {
-  "activations": 1169,
+  "activations": 1171,
   "parks": 496,
-  "qsos": 40260,
-  "hunter_qsos": 18391,
-  "pace_activations": 1205,
-  "pace_qsos": 41511
+  "qsos": 40311,
+  "hunter_qsos": 18428,
+  "pace_activations": 1204,
+  "pace_qsos": 41447
  },
  "past_seasons": [
   {

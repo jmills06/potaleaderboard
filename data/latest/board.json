@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T06:00:26.309857-05:00",
+ "generated": "2026-12-23T06:00:24.885754-05:00",
  "season": 2026,
- "days_remaining": 9,
+ "days_remaining": 8,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -60,7 +60,7 @@
   "2026-12-03",
   "2026-12-10",
   "2026-12-17",
-  "2026-12-22"
+  "2026-12-23"
  ],
  "operators": [
   {
@@ -72,12 +72,12 @@
    "activations": 247,
    "parks": 72,
    "qsos": 11514,
-   "hunter_qsos": 2934,
+   "hunter_qsos": 2935,
    "hunter_parks": 492,
    "qsos_per_activation": 46.6,
-   "score_30d": 235,
+   "score_30d": 224,
    "activity": "fire",
-   "streak_weeks": 11,
+   "streak_weeks": 3,
    "spark": [
     0,
     310,
@@ -220,12 +220,12 @@
    "activations": 153,
    "parks": 67,
    "qsos": 4688,
-   "hunter_qsos": 1420,
+   "hunter_qsos": 1424,
    "hunter_parks": 534,
    "qsos_per_activation": 30.6,
    "score_30d": 168,
    "activity": "fire",
-   "streak_weeks": 10,
+   "streak_weeks": 12,
    "spark": [
     0,
     54,
@@ -442,8 +442,8 @@
    "activations": 74,
    "parks": 16,
    "qsos": 2104,
-   "hunter_qsos": 2377,
-   "hunter_parks": 487,
+   "hunter_qsos": 2390,
+   "hunter_parks": 490,
    "qsos_per_activation": 28.4,
    "score_30d": 43,
    "activity": "week",
@@ -516,8 +516,8 @@
    "activations": 68,
    "parks": 31,
    "qsos": 2173,
-   "hunter_qsos": 1326,
-   "hunter_parks": 548,
+   "hunter_qsos": 1327,
+   "hunter_parks": 549,
    "qsos_per_activation": 32.0,
    "score_30d": 9,
    "activity": "week",
@@ -593,7 +593,7 @@
    "hunter_qsos": 383,
    "hunter_parks": 209,
    "qsos_per_activation": 24.5,
-   "score_30d": 169,
+   "score_30d": 158,
    "activity": "twoweek",
    "streak_weeks": 1,
    "spark": [
@@ -734,16 +734,16 @@
    "name": "Greg Bodker",
    "qth": "Houghton Lake,  Michigan EN-74",
    "gravatar": "d8bc406f844a64e222b477a58ae02da4",
-   "score": 646,
+   "score": 647,
    "activations": 41,
    "parks": 11,
    "qsos": 2957,
-   "hunter_qsos": 2768,
-   "hunter_parks": 1120,
+   "hunter_qsos": 2786,
+   "hunter_parks": 1136,
    "qsos_per_activation": 72.1,
-   "score_30d": 45,
+   "score_30d": 46,
    "activity": "week",
-   "streak_weeks": 2,
+   "streak_weeks": 3,
    "spark": [
     0,
     2,
@@ -796,10 +796,10 @@
     602,
     630,
     645,
-    646
+    647
    ],
    "rank": 10,
-   "gap_to_next": 124,
+   "gap_to_next": 123,
    "prev_rank_30d": 10,
    "movement": 0
   },
@@ -873,7 +873,7 @@
     471
    ],
    "rank": 11,
-   "gap_to_next": 175,
+   "gap_to_next": 176,
    "prev_rank_30d": 11,
    "movement": 0
   },
@@ -960,8 +960,8 @@
    "activations": 22,
    "parks": 10,
    "qsos": 445,
-   "hunter_qsos": 576,
-   "hunter_parks": 411,
+   "hunter_qsos": 583,
+   "hunter_parks": 416,
    "qsos_per_activation": 20.2,
    "score_30d": 15,
    "activity": "twoweek",
@@ -1108,7 +1108,7 @@
    "activations": 12,
    "parks": 6,
    "qsos": 147,
-   "hunter_qsos": 618,
+   "hunter_qsos": 619,
    "hunter_parks": 330,
    "qsos_per_activation": 12.2,
    "score_30d": 1,
@@ -1552,8 +1552,8 @@
    "activations": 0,
    "parks": -3,
    "qsos": 0,
-   "hunter_qsos": 26,
-   "hunter_parks": 12,
+   "hunter_qsos": 27,
+   "hunter_parks": 13,
    "qsos_per_activation": 0,
    "score_30d": -8,
    "activity": "inactive",
@@ -1635,28 +1635,28 @@
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 2934
+   "value": 2935
   },
   "hot_hand": {
    "callsign": "KN4AL",
    "name": "Jason Maguran",
    "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 235
+   "value": 224
   },
   "longest_streak": {
-   "callsign": "KN4AL",
-   "name": "Jason Maguran",
-   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "value": 11
+   "callsign": "W8TMB",
+   "name": "Terry Bone",
+   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
+   "value": 12
   }
  },
  "group": {
   "activations": 1173,
   "parks": 496,
   "qsos": 40442,
-  "hunter_qsos": 18515,
-  "pace_activations": 1203,
-  "pace_qsos": 41464
+  "hunter_qsos": 18561,
+  "pace_activations": 1199,
+  "pace_qsos": 41348
  },
  "past_seasons": [
   {

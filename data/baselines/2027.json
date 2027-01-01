@@ -1,0 +1,292 @@
+{
+  "season": 2027,
+  "created": "2027-01-01T06:00:25.505317-05:00",
+  "operators": {
+    "K8ERS": {
+      "activator": {
+        "activations": 229,
+        "parks": 121,
+        "qsos": 8202
+      },
+      "hunter": {
+        "parks": 963,
+        "qsos": 1916
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "K8GNG": {
+      "activator": {
+        "activations": 48,
+        "parks": 17,
+        "qsos": 1027
+      },
+      "hunter": {
+        "parks": 172,
+        "qsos": 210
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "K8JKU": {
+      "activator": {
+        "activations": 302,
+        "parks": 146,
+        "qsos": 8250
+      },
+      "hunter": {
+        "parks": 1222,
+        "qsos": 2833
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "K8MST": {
+      "activator": {
+        "activations": 308,
+        "parks": 124,
+        "qsos": 10299
+      },
+      "hunter": {
+        "parks": 2295,
+        "qsos": 5007
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "K8ZRY": {
+      "activator": {
+        "activations": 114,
+        "parks": 40,
+        "qsos": 5898
+      },
+      "hunter": {
+        "parks": 1366,
+        "qsos": 2218
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KB4LS": {
+      "activator": {
+        "activations": 54,
+        "parks": 22,
+        "qsos": 1659
+      },
+      "hunter": {
+        "parks": 1857,
+        "qsos": 3647
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KB8JIU": {
+      "activator": {
+        "activations": 6,
+        "parks": 3,
+        "qsos": 140
+      },
+      "hunter": {
+        "parks": 203,
+        "qsos": 241
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KC8RC": {
+      "activator": {
+        "activations": 63,
+        "parks": 46,
+        "qsos": 1117
+      },
+      "hunter": {
+        "parks": 730,
+        "qsos": 1147
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KE8WPS": {
+      "activator": {
+        "activations": 0,
+        "parks": 0,
+        "qsos": 15
+      },
+      "hunter": {
+        "parks": 12,
+        "qsos": 14
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KF8BWN": {
+      "activator": {
+        "activations": 5,
+        "parks": 4,
+        "qsos": 181
+      },
+      "hunter": {
+        "parks": 5,
+        "qsos": 24
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "KN4AL": {
+      "activator": {
+        "activations": 1096,
+        "parks": 584,
+        "qsos": 44303
+      },
+      "hunter": {
+        "parks": 4491,
+        "qsos": 14885
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "N1RWJ": {
+      "activator": {
+        "activations": 170,
+        "parks": 100,
+        "qsos": 4278
+      },
+      "hunter": {
+        "parks": 695,
+        "qsos": 1182
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "N8JRD": {
+      "activator": {
+        "activations": 87,
+        "parks": 31,
+        "qsos": 4758
+      },
+      "hunter": {
+        "parks": 931,
+        "qsos": 1624
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "N8LEK": {
+      "activator": {
+        "activations": 574,
+        "parks": 329,
+        "qsos": 14215
+      },
+      "hunter": {
+        "parks": 1759,
+        "qsos": 4278
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "NU8M": {
+      "activator": {
+        "activations": 81,
+        "parks": 18,
+        "qsos": 2713
+      },
+      "hunter": {
+        "parks": 488,
+        "qsos": 761
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8EDE": {
+      "activator": {
+        "activations": 24,
+        "parks": 12,
+        "qsos": 470
+      },
+      "hunter": {
+        "parks": 467,
+        "qsos": 647
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8JLN": {
+      "activator": {
+        "activations": 104,
+        "parks": 49,
+        "qsos": 2368
+      },
+      "hunter": {
+        "parks": 467,
+        "qsos": 714
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8KNX": {
+      "activator": {
+        "activations": 189,
+        "parks": 83,
+        "qsos": 5518
+      },
+      "hunter": {
+        "parks": 1584,
+        "qsos": 3196
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8MCV": {
+      "activator": {
+        "activations": 29,
+        "parks": 21,
+        "qsos": 359
+      },
+      "hunter": {
+        "parks": 611,
+        "qsos": 1011
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8MSC": {
+      "activator": {
+        "activations": 807,
+        "parks": 269,
+        "qsos": 32013
+      },
+      "hunter": {
+        "parks": 3448,
+        "qsos": 10507
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "W8TMB": {
+      "activator": {
+        "activations": 414,
+        "parks": 205,
+        "qsos": 15432
+      },
+      "hunter": {
+        "parks": 2352,
+        "qsos": 4728
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    },
+    "WB8IZM": {
+      "activator": {
+        "activations": 162,
+        "parks": 43,
+        "qsos": 14029
+      },
+      "hunter": {
+        "parks": 4486,
+        "qsos": 9477
+      },
+      "captured": "2027-01-01",
+      "source": "season-boundary"
+    }
+  }
+}

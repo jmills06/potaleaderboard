@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01T06:00:21.967005-05:00",
+ "generated": "2027-01-02T06:00:20.345524-05:00",
  "season": 2027,
- "days_remaining": 364,
+ "days_remaining": 363,
  "weights": {
   "activations": 10,
   "unique_parks": 3,
@@ -9,9 +9,274 @@
   "hunter_qsos": 0.02
  },
  "sample_dates": [
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "operators": [
+  {
+   "callsign": "W8MSC",
+   "name": "Mike Case",
+   "qth": "South Lyon, MI",
+   "gravatar": "800c9b24121fa602a348f43ca260105f",
+   "score": 115,
+   "activations": 8,
+   "parks": 8,
+   "qsos": 195,
+   "hunter_qsos": 38,
+   "hunter_parks": 12,
+   "qsos_per_activation": 24.4,
+   "score_30d": 115,
+   "activity": "fire",
+   "streak_weeks": 4,
+   "spark": [
+    0,
+    115
+   ],
+   "rank": 1,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "qth": "White Lake, MI",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "score": 44,
+   "activations": 3,
+   "parks": 0,
+   "qsos": 252,
+   "hunter_qsos": 45,
+   "hunter_parks": 14,
+   "qsos_per_activation": 84.0,
+   "score_30d": 44,
+   "activity": "fire",
+   "streak_weeks": 13,
+   "spark": [
+    0,
+    44
+   ],
+   "rank": 2,
+   "gap_to_next": 71,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "N8JRD",
+   "name": "Jim Davis",
+   "qth": "South Lyon, Michigan",
+   "gravatar": "dbefeff15b646d38d2e5c9301caa0412",
+   "score": 16,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 109,
+   "hunter_qsos": 14,
+   "hunter_parks": 7,
+   "qsos_per_activation": 109.0,
+   "score_30d": 16,
+   "activity": "week",
+   "streak_weeks": 1,
+   "spark": [
+    0,
+    16
+   ],
+   "rank": 3,
+   "gap_to_next": 28,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "K8JKU",
+   "name": "James Mills",
+   "qth": "Clarkston, MI",
+   "gravatar": "e428864f39d970fcabea84e637d4f0f4",
+   "score": 12,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 31,
+   "hunter_qsos": 10,
+   "hunter_parks": 5,
+   "qsos_per_activation": 31.0,
+   "score_30d": 12,
+   "activity": "fire",
+   "streak_weeks": 2,
+   "spark": [
+    0,
+    12
+   ],
+   "rank": 4,
+   "gap_to_next": 4,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "N8LEK",
+   "name": "Louis Kolenc",
+   "qth": "Michigan",
+   "gravatar": "89bc8c38bc966a047b7e9157416df9e3",
+   "score": 12,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 30,
+   "hunter_qsos": 13,
+   "hunter_parks": 5,
+   "qsos_per_activation": 30.0,
+   "score_30d": 12,
+   "activity": "fire",
+   "streak_weeks": 1,
+   "spark": [
+    0,
+    12
+   ],
+   "rank": 5,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "W8EDE",
+   "name": "Edward Ernest",
+   "qth": "Manchester, MI",
+   "gravatar": "1179def46e76d85186be46cbd37b621a",
+   "score": 11,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 12,
+   "hunter_qsos": 7,
+   "hunter_parks": 7,
+   "qsos_per_activation": 12.0,
+   "score_30d": 11,
+   "activity": "week",
+   "streak_weeks": 1,
+   "spark": [
+    0,
+    11
+   ],
+   "rank": 6,
+   "gap_to_next": 1,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "W8JLN",
+   "name": "Joe Nunham",
+   "qth": "Chelsea, MI",
+   "gravatar": "190139bbef45741f5b437975572d894e",
+   "score": 11,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 12,
+   "hunter_qsos": 2,
+   "hunter_parks": 2,
+   "qsos_per_activation": 12.0,
+   "score_30d": 11,
+   "activity": "week",
+   "streak_weeks": 1,
+   "spark": [
+    0,
+    11
+   ],
+   "rank": 7,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "W8KNX",
+   "name": "Rory Locke",
+   "qth": "South Lyon, MI",
+   "gravatar": "bca9066d200a8f9cc25d6cb63cf09761",
+   "score": 11,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 23,
+   "hunter_qsos": 16,
+   "hunter_parks": 6,
+   "qsos_per_activation": 23.0,
+   "score_30d": 11,
+   "activity": "week",
+   "streak_weeks": 2,
+   "spark": [
+    0,
+    11
+   ],
+   "rank": 8,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "W8TMB",
+   "name": "Terry Bone",
+   "qth": "Canton Michigan",
+   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
+   "score": 11,
+   "activations": 1,
+   "parks": 0,
+   "qsos": 11,
+   "hunter_qsos": 7,
+   "hunter_parks": 3,
+   "qsos_per_activation": 11.0,
+   "score_30d": 11,
+   "activity": "fire",
+   "streak_weeks": 24,
+   "spark": [
+    0,
+    11
+   ],
+   "rank": 9,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "K8MST",
+   "name": "Mark S. Torigian",
+   "qth": "Fowlerville, Michigan",
+   "gravatar": "9b5cd665e3a4043cf2245ebf25410247",
+   "score": 1,
+   "activations": 0,
+   "parks": 0,
+   "qsos": 0,
+   "hunter_qsos": 26,
+   "hunter_parks": 13,
+   "qsos_per_activation": 0,
+   "score_30d": 1,
+   "activity": "fire",
+   "streak_weeks": 1,
+   "spark": [
+    0,
+    1
+   ],
+   "rank": 10,
+   "gap_to_next": 10,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
+  {
+   "callsign": "WB8IZM",
+   "name": "Greg Bodker",
+   "qth": "Houghton Lake,  Michigan EN-74",
+   "gravatar": "d8bc406f844a64e222b477a58ae02da4",
+   "score": 1,
+   "activations": 0,
+   "parks": 0,
+   "qsos": 0,
+   "hunter_qsos": 26,
+   "hunter_parks": 18,
+   "qsos_per_activation": 0,
+   "score_30d": 1,
+   "activity": "month",
+   "streak_weeks": 0,
+   "spark": [
+    0,
+    1
+   ],
+   "rank": 11,
+   "gap_to_next": 0,
+   "prev_rank_30d": null,
+   "movement": "new"
+  },
   {
    "callsign": "K8ERS",
    "name": "Eric Stoddart",
@@ -21,17 +286,18 @@
    "activations": 0,
    "parks": 0,
    "qsos": 0,
-   "hunter_qsos": 0,
+   "hunter_qsos": 1,
    "hunter_parks": 0,
    "qsos_per_activation": 0,
    "score_30d": 0,
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 1,
-   "gap_to_next": 0,
+   "rank": 12,
+   "gap_to_next": 1,
    "prev_rank_30d": null,
    "movement": "new"
   },
@@ -51,55 +317,10 @@
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 2,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "K8JKU",
-   "name": "James Mills",
-   "qth": "Clarkston, MI",
-   "gravatar": "e428864f39d970fcabea84e637d4f0f4",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 2,
-   "spark": [
-    0
-   ],
-   "rank": 3,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "K8MST",
-   "name": "Mark S. Torigian",
-   "qth": "Fowlerville, Michigan",
-   "gravatar": "9b5cd665e3a4043cf2245ebf25410247",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 1,
-   "spark": [
-    0
-   ],
-   "rank": 4,
+   "rank": 13,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -120,9 +341,10 @@
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 5,
+   "rank": 14,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -143,9 +365,10 @@
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 6,
+   "rank": 15,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -159,16 +382,17 @@
    "activations": 0,
    "parks": 0,
    "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
+   "hunter_qsos": 2,
+   "hunter_parks": 2,
    "qsos_per_activation": 0,
    "score_30d": 0,
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 7,
+   "rank": 16,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -189,9 +413,10 @@
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 8,
+   "rank": 17,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -212,32 +437,10 @@
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 9,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "KN4AL",
-   "name": "Jason Maguran",
-   "qth": "White Lake, MI",
-   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 13,
-   "spark": [
-    0
-   ],
-   "rank": 10,
+   "rank": 18,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -251,62 +454,17 @@
    "activations": 0,
    "parks": 0,
    "qsos": 0,
-   "hunter_qsos": 0,
+   "hunter_qsos": 1,
    "hunter_parks": 0,
    "qsos_per_activation": 0,
    "score_30d": 0,
    "activity": "week",
    "streak_weeks": 1,
    "spark": [
+    0,
     0
    ],
-   "rank": 11,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "N8JRD",
-   "name": "Jim Davis",
-   "qth": "South Lyon, Michigan",
-   "gravatar": "dbefeff15b646d38d2e5c9301caa0412",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "inactive",
-   "streak_weeks": 0,
-   "spark": [
-    0
-   ],
-   "rank": 12,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "N8LEK",
-   "name": "Louis Kolenc",
-   "qth": "Michigan",
-   "gravatar": "89bc8c38bc966a047b7e9157416df9e3",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 1,
-   "spark": [
-    0
-   ],
-   "rank": 13,
+   "rank": 19,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -320,85 +478,17 @@
    "activations": 0,
    "parks": 0,
    "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
+   "hunter_qsos": 1,
+   "hunter_parks": 1,
    "qsos_per_activation": 0,
    "score_30d": 0,
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
+    0,
     0
    ],
-   "rank": 14,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "W8EDE",
-   "name": "Edward Ernest",
-   "qth": "Manchester, MI",
-   "gravatar": "1179def46e76d85186be46cbd37b621a",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "month",
-   "streak_weeks": 0,
-   "spark": [
-    0
-   ],
-   "rank": 15,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "W8JLN",
-   "name": "Joe Nunham",
-   "qth": "Chelsea, MI",
-   "gravatar": "190139bbef45741f5b437975572d894e",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "month",
-   "streak_weeks": 0,
-   "spark": [
-    0
-   ],
-   "rank": 16,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "W8KNX",
-   "name": "Rory Locke",
-   "qth": "South Lyon, MI",
-   "gravatar": "bca9066d200a8f9cc25d6cb63cf09761",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "twoweek",
-   "streak_weeks": 1,
-   "spark": [
-    0
-   ],
-   "rank": 17,
+   "rank": 20,
    "gap_to_next": 0,
    "prev_rank_30d": null,
    "movement": "new"
@@ -412,82 +502,14 @@
    "activations": 0,
    "parks": 0,
    "qsos": 0,
-   "hunter_qsos": 0,
+   "hunter_qsos": 1,
    "hunter_parks": 0,
    "qsos_per_activation": 0,
    "score_30d": 0,
    "activity": "inactive",
    "streak_weeks": 0,
    "spark": [
-    0
-   ],
-   "rank": 18,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "W8MSC",
-   "name": "Mike Case",
-   "qth": "South Lyon, MI",
-   "gravatar": "800c9b24121fa602a348f43ca260105f",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 5,
-   "spark": [
-    0
-   ],
-   "rank": 19,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "W8TMB",
-   "name": "Terry Bone",
-   "qth": "Canton Michigan",
-   "gravatar": "4dcc75c4a0836b8eeb3278e9ab6388a1",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "fire",
-   "streak_weeks": 24,
-   "spark": [
-    0
-   ],
-   "rank": 20,
-   "gap_to_next": 0,
-   "prev_rank_30d": null,
-   "movement": "new"
-  },
-  {
-   "callsign": "WB8IZM",
-   "name": "Greg Bodker",
-   "qth": "Houghton Lake,  Michigan EN-74",
-   "gravatar": "d8bc406f844a64e222b477a58ae02da4",
-   "score": 0,
-   "activations": 0,
-   "parks": 0,
-   "qsos": 0,
-   "hunter_qsos": 0,
-   "hunter_parks": 0,
-   "qsos_per_activation": 0,
-   "score_30d": 0,
-   "activity": "month",
-   "streak_weeks": 0,
-   "spark": [
+    0,
     0
    ],
    "rank": 21,
@@ -498,23 +520,28 @@
  ],
  "categories": {
   "park_explorer": {
-   "callsign": "K8ERS",
-   "name": "Eric Stoddart",
-   "gravatar": "4ea2e827d10802c4822fba29475758ae",
-   "value": 0
+   "callsign": "W8MSC",
+   "name": "Mike Case",
+   "gravatar": "800c9b24121fa602a348f43ca260105f",
+   "value": 8
   },
-  "rate_machine": null,
+  "rate_machine": {
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 84.0
+  },
   "top_hunter": {
-   "callsign": "K8ERS",
-   "name": "Eric Stoddart",
-   "gravatar": "4ea2e827d10802c4822fba29475758ae",
-   "value": 0
+   "callsign": "KN4AL",
+   "name": "Jason Maguran",
+   "gravatar": "380e26746c24b011aeeeee45b2fe9788",
+   "value": 45
   },
   "hot_hand": {
-   "callsign": "K8ERS",
-   "name": "Eric Stoddart",
-   "gravatar": "4ea2e827d10802c4822fba29475758ae",
-   "value": 0
+   "callsign": "W8MSC",
+   "name": "Mike Case",
+   "gravatar": "800c9b24121fa602a348f43ca260105f",
+   "value": 115
   },
   "longest_streak": {
    "callsign": "W8TMB",
@@ -524,12 +551,12 @@
   }
  },
  "group": {
-  "activations": 0,
-  "parks": 0,
-  "qsos": 0,
-  "hunter_qsos": 0,
-  "pace_activations": 0,
-  "pace_qsos": 0
+  "activations": 18,
+  "parks": 8,
+  "qsos": 675,
+  "hunter_qsos": 210,
+  "pace_activations": 3285,
+  "pace_qsos": 123188
  },
  "past_seasons": [
   {
